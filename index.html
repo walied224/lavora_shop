@@ -3,25 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="هتلاقي Shop - كل اللي بتدور عليه هتلاقيه هنا. تسوق منتجات متنوعة بسهولة.">
+  <meta name="description" content="lavora-shop - كل اللي بتدور عليه هتلاقيه هنا. تسوق منتجات متنوعة بسهولة.">
   <meta name="theme-color" content="#171717">
-  <title>هتلاقي Shop</title>
+  <title>lavora-shop</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="announcement">✨ اكتشف اختيارات جديدة كل يوم — تجربة تسوق أسهل مع هتلاقي Shop</div>
+  <div class="announcement">✨ اكتشف اختيارات جديدة كل يوم — تجربة تسوق أسهل مع lavora-shop</div>
   <header class="header">
-    <a class="brand" href="#" aria-label="هتلاقي Shop الصفحة الرئيسية"><span class="brand-ar">هتلاقي</span><span class="brand-en">SHOP</span></a>
+    <a class="brand" href="#" aria-label="lavora-shop الصفحة الرئيسية"><span class="brand-ar">lavora</span><span class="brand-en">SHOP</span></a>
     <nav class="nav" id="nav">
       <a href="#home">الرئيسية</a><a href="#categories">الأقسام</a><a href="#products">المنتجات</a><a href="#about">عن المتجر</a>
     </nav>
     <div class="header-actions">
       <button class="icon-btn" id="searchToggle" aria-label="بحث">⌕</button>
+      <button class="wishlist-btn" id="wishlistToggle">♡</button>
       <button class="cart-btn" id="cartToggle">السلة <span id="cartCount">0</span></button>
       <button class="menu-btn" id="menuToggle" aria-label="القائمة">☰</button>
+      <button class="icon-btn" id="themeToggle" aria-label="الوضع الليلي">☀️</button>
     </div>
   </header>
 
@@ -39,7 +41,7 @@
         <div class="hero-card">
           <span class="hero-card-small">THE EVERYDAY EDIT</span>
           <div class="hero-card-shapes"><div class="shape shape-a"></div><div class="shape shape-b"></div><div class="shape shape-c"></div></div>
-          <div class="hero-card-bottom"><b>هتلاقي SHOP</b><span>DISCOVER YOUR NEXT FAVORITE</span></div>
+          <div class="hero-card-bottom"><b>lavora SHOP</b><span>DISCOVER YOUR NEXT FAVORITE</span></div>
         </div>
         <span class="floating-tag">FIND MORE.</span>
       </div>
@@ -62,14 +64,14 @@
     </section>
 
     <section class="section products-section" id="products">
-      <div class="section-heading"><div><span class="eyebrow">THE COLLECTION</span><h2>اختيارات هتلاقيها</h2></div><p>منتجات مختارة لتجربة تسوق ألطف.</p></div>
+      <div class="section-heading"><div><span class="eyebrow">THE COLLECTION</span><h2>اختيارات lavora</h2></div><p>منتجات مختارة لتجربة تسوق ألطف.</p></div>
       <div class="toolbar"><div class="filters" id="filters"><button class="filter active" data-filter="الكل">الكل</button><button class="filter" data-filter="إلكترونيات">إلكترونيات</button><button class="filter" data-filter="منزل ومطبخ">منزل ومطبخ</button><button class="filter" data-filter="موضة وإكسسوارات">موضة وإكسسوارات</button><button class="filter" data-filter="عناية وجمال">عناية وجمال</button></div><input id="searchInput" type="search" placeholder="ابحث عن منتج..." aria-label="ابحث عن منتج"></div>
       <div class="product-grid" id="productGrid"></div>
     </section>
 
     <section class="editorial" id="about">
       <div><span class="eyebrow">A LITTLE ABOUT US</span><h2>مش مجرد متجر.<br><em>مكان تلاقي فيه اللي يناسبك.</em></h2></div>
-      <p>هتلاقي Shop فكرة متجر إلكتروني متنوع، هدفه يجمع منتجات من فئات مختلفة في تجربة واحدة واضحة وسهلة. بنؤمن إن التسوق الحلو يبدأ من اختيار مريح ومعلومات واضحة.</p>
+      <p>lavora-shop فكرة متجر إلكتروني متنوع، هدفه يجمع منتجات من فئات مختلفة في تجربة واحدة واضحة وسهلة. بنؤمن إن التسوق الحلو يبدأ من اختيار مريح ومعلومات واضحة.</p>
     </section>
 
     <section class="newsletter">
@@ -78,13 +80,13 @@
     </section>
   </main>
 
-  <footer><a class="brand footer-brand" href="#"><span class="brand-ar">هتلاقي</span><span class="brand-en">SHOP</span></a><span>© <span id="year"></span> هتلاقي Shop — جميع الحقوق محفوظة</span><span>صُنع بشغف في مصر</span></footer>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-ar">lavora</span><span class="brand-en">SHOP</span></a><span>© <span id="year"></span> lavora-shop — جميع الحقوق محفوظة</span><span>صُنع بشغف في مصر</span></footer>
 
   <div class="overlay" id="overlay"></div>
   <aside class="cart-drawer" id="cartDrawer" aria-label="سلة المشتريات">
     <div class="drawer-head"><h3>سلة مشترياتك</h3><button id="closeCart" class="close-btn">✕</button></div>
     <div id="cartItems" class="cart-items"><p class="empty">السلة لسه فاضية. اختار منتجات تعجبك.</p></div>
-    <div class="cart-bottom"><div class="total"><span>الإجمالي التقريبي</span><b id="cartTotal">0 ج.م</b></div><button class="primary-btn full" id="checkoutBtn">إرسال الطلب عبر واتساب</button><small>الطلب للتأكيد مع فريق المتجر، والدفع يتم بالاتفاق عند التواصل.</small></div>
+    <div class="cart-bottom"><div class="total"><span>الإجمالي الفرعي</span><b id="cartTotal">0 ج.م</b></div><button class="primary-btn full" id="checkoutBtn">متابعة إتمام الطلب ➔</button><small>توصيل سريع مع خيارات دفع متعددة والدفع عند الاستلام.</small></div>
   </aside>
   <div class="toast" id="toast"></div>
   <script src="script.js"></script>
